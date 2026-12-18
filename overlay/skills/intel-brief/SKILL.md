@@ -27,6 +27,12 @@ Tone: clear, calm, factual, hopeful where the facts allow. No hype.
 
 ## Rules
 
+0. **Focus and sources.** Lead with progress and practical news (infrastructure,
+   health, the economy and the gourde, government decisions that change daily life,
+   culture). Violence and gang news only when people must act on it. Use only
+   findings from the logbook, which come from the non-US sources registry in the
+   haiti-osint-sweep skill. If the logbook is empty or stale, run that skill first.
+
 1. **Plain words in the brief.** Say "high confidence", "moderate confidence" or
    "low confidence", never letter codes. Codes go in `notes.md` only.
 2. **Every claim traces to a finding.** No finding, no claim.

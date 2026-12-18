@@ -1,26 +1,29 @@
-# Kouri on ZimaOS: paste into App Store > Custom Install (Import / Docker Compose).
-# Runs beside your current Unsloth. Its own data, its own port. Delete it any time.
+# Kouri v0.3 on ZimaOS: App Store > Custom Install > Import, paste, install.
+# Runs beside your current Unsloth, with its own data and port. Delete it any time.
 #
-# CHANGE the three paths marked CHANGE to match your NOVA folder layout,
-# and set your own password.
+# CHANGE the three paths marked CHANGE (same as v0.2) and the password.
 name: kouri
 services:
   kouri:
-    image: unsloth/unsloth:latest
+    # Pinned: the Kouri overlay is built for exactly this Unsloth release.
+    image: unsloth/unsloth:v0.1.935-beta
     container_name: kouri
     restart: unless-stopped
-    # Applies the Kouri overlay, then starts Unsloth Studio as normal.
     command: ["bash", "-c", "bash /kouri/apply.sh; exec /usr/local/bin/unsloth-studio-launch"]
     ports:
       - "8890:8000"   # Kouri web UI at http://NOVA:8890
+    # Public DNS for Kouri only, so page reads don't depend on AdGuard on the same box.
+    dns:
+      - 1.1.1.1
+      - 9.9.9.9
     environment:
       UNSLOTH_STUDIO_PASSWORD: "CHANGE-ME"
     volumes:
-      # CHANGE: the folder where you unzipped the Kouri overlay (holds apply.sh).
+      # CHANGE: the folder holding the Kouri overlay (apply.sh must sit directly in it).
       - /DATA/AppData/kouri/overlay:/kouri:ro
       # CHANGE: Kouri's own data (accounts, chats, projects, skills).
       - /DATA/AppData/kouri/data:/opt/unsloth-studio
-      # CHANGE: share your existing model downloads so nothing re-downloads.
+      # CHANGE: your existing model downloads, shared so nothing re-downloads.
       - /DATA/AppData/unsloth/huggingface:/workspace/.cache/huggingface
     deploy:
       resources:

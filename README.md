@@ -32,8 +32,16 @@ Delete the Kouri folders if you want the space back.
 The compose uses `unsloth/unsloth:latest`. To take Unsloth's updates, pull the
 new image in ZimaOS. Kouri's overlay re-applies itself on the next start.
 
-## Known limits (v0.2)
+## How Kouri is built (v0.3+)
 
-- The browser tab title switches back to "Unsloth" after the page loads, and
-  in-app text still says Unsloth. A full rename needs a source build: next pass.
-- Pings appear as "PING:" in the Scheduled results, not phone notifications yet.
+- `build/kouri-frontend.patch` holds every change to Unsloth's interface (rename,
+  logo, icons). `build/build.sh` re-applies it to the pinned Unsloth release and
+  rebuilds `overlay/dist` (not stored in git; it ships in the release zip).
+- `overlay/patches/` holds small server-side patches applied at start.
+- Pinned Unsloth release: `v0.1.935-beta` (compose and build.sh must match).
+
+## Known limits (v0.3)
+
+- Text inside the app is renamed in all 25 languages; a few developer-facing
+  messages and Unsloth's own model names (unsloth/...) still say Unsloth, on purpose.
+- Pings appear as "PING:" in the Scheduled results, not phone notifications yet (Pass 2).

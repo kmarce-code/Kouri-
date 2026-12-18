@@ -62,47 +62,62 @@ worth telling them that they would not already hear from US outlets.
 8. **End the run** with a short list: findings added (IDs), findings skipped as
    repeats (count), pages you could not open (count).
 
-## Where to look (non-US only)
+## Where to look: the sources registry
 
-Edit this list on the Skills page any time.
+Use ONLY the addresses below, with their grade letter as the source's reliability.
+Never guess or type a web address that is not listed. If the project root has a
+`sources-registry.md`, it overrides this list (the user keeps it up to date).
+A new source you come across goes in `logbook/suggested-sources.md` (outlet, address,
+where you found it, suggested grade); never use it as a source until the user adds it.
 
 ### Haitian outlets
-- Le Nouvelliste (French)
-- Ayibopost (French and Creole)
-- Gazette Haïti
-- Haïti Libre
-- Radio Télévision Caraïbes (RTVC)
-- Juno7
-- Loop Haiti
-- Le National
-- Alterpresse
-- Radio Kiskeya
+
+| Outlet | Address | Language | Type | Grade | Why | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Le Nouvelliste | https://www.lenouvelliste.com | French | Daily newspaper | B | Oldest daily (1898), editors, widely cited | Best single starting point |
+| AyiboPost | https://ayibopost.com | French, Creole | Investigative site | B | Original reporting, editorial standards | Good on infrastructure and economy |
+| AlterPresse | https://www.alterpresse.org | French | News agency | B | Long-running independent agency | |
+| Radio Kiskeya | https://www.radiokiskeya.com | French, Creole | Radio newsroom | B | Established newsroom | **check** address |
+| Le National | https://www.lenational.org | French | Newspaper | C | Newer (2015), mixed record | **check** address |
+| Juno7 | https://www.juno7.ht | French | Digital news | C | Fast, lighter verification | Good for leads, confirm elsewhere |
+| Gazette Haïti | https://www.gazettehaiti.com | French | Digital news | C | Mixed record | **check** address |
+| Haïti Libre | https://www.haitilibre.com | French, English | Aggregator | C | Often reposts others' reports | Trace to the original source |
+| Loop Haiti | https://haiti.loopnews.com | French, English | Digital news | C | Regional network, light depth | loophaiti.com redirects here |
+| Signal FM | https://www.signalfmhaiti.com | French, Creole | Radio newsroom | C | Mixed record | **check** address |
 
 ### Caribbean and Dominican press
-- Diario Libre (Dominican Republic)
-- Listín Diario (Dominican Republic)
-- Jamaica Gleaner
-- CARICOM news releases
+
+| Outlet | Address | Language | Type | Grade | Why | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Diario Libre | https://www.diariolibre.com | Spanish | Newspaper (DR) | B | Established daily | Dominican angle on Haiti: watch for bias |
+| Listín Diario | https://listindiario.com | Spanish | Newspaper (DR) | B | Established daily | Same caution |
+| Jamaica Gleaner | https://jamaica-gleaner.com | English | Newspaper | B | Established daily | Caribbean view |
+| CARICOM | https://caricom.org | English | Regional body | B | Official statements | Positions, not independent reporting |
 
 ### French and Canadian press
-- Le Monde
-- RFI (Radio France Internationale), French and Creole services
-- France 24
-- Radio-Canada / CBC
-- Le Devoir
 
-### International bodies (primary documents)
-- UN OCHA / ReliefWeb (Haiti page)
-- World Bank (Haiti country page and press releases)
-- Inter-American Development Bank (Haiti)
-- PAHO / WHO (Haiti)
+| Outlet | Address | Language | Type | Grade | Why | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| RFI | https://www.rfi.fr | French (Creole service too) | Public broadcaster | B | Editors, foreign desk | |
+| France 24 | https://www.france24.com/fr | French | Public broadcaster | B | Editors, foreign desk | |
+| Le Monde | https://www.lemonde.fr | French | Newspaper | B | Editors, corrections | Paywall on some pages |
+| Radio-Canada | https://ici.radio-canada.ca | French | Public broadcaster | B | Large Haitian diaspora coverage | |
+| Le Devoir | https://www.ledevoir.com | French | Newspaper | B | Editors, corrections | |
 
-### Government of Haiti
-- Official government and ministry pages and their verified social accounts
-- Banque de la République d'Haïti (BRH): exchange rate and bulletins
+### Primary documents (official data)
+
+| Outlet | Address | Language | Type | Grade | Why | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Banque de la République d'Haïti (BRH) | https://www.brh.ht | French | Central bank | A | Official exchange rate and bulletins | Source for the gourde |
+| ReliefWeb (OCHA) | https://reliefweb.int/country/hti | English, French | UN documents | A | Primary UN reports | Partner reports posted there vary: grade by author |
+| World Bank | https://www.worldbank.org/en/country/haiti | English | Development bank | A | Its own projects and data | |
+| Inter-American Development Bank | https://www.iadb.org | English, Spanish | Development bank | A | Its own projects and loans | |
+| PAHO / WHO | https://www.paho.org/en/haiti | English | Health agency | A | Health facilities and programs | |
+| Government of Haiti ministries | official .gouv.ht / .ht pages | French | Government | B | Official, but political | Confirm big claims elsewhere |
 
 ### Skip
-- US-based outlets and US wire copy (AP), even when rerun by the outlets above.
+
+US-based outlets and US wire copy (AP), even when other outlets rerun them.
 
 ## What counts as big (worth a ping)
 
