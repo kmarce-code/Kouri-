@@ -1,0 +1,31 @@
+# Kouri on ZimaOS: paste into App Store > Custom Install (Import / Docker Compose).
+# Runs beside your current Unsloth. Its own data, its own port. Delete it any time.
+#
+# CHANGE the three paths marked CHANGE to match your NOVA folder layout,
+# and set your own password.
+name: kouri
+services:
+  kouri:
+    image: unsloth/unsloth:latest
+    container_name: kouri
+    restart: unless-stopped
+    # Applies the Kouri overlay, then starts Unsloth Studio as normal.
+    command: ["bash", "-c", "bash /kouri/apply.sh; exec /usr/local/bin/unsloth-studio-launch"]
+    ports:
+      - "8890:8000"   # Kouri web UI at http://NOVA:8890
+    environment:
+      UNSLOTH_STUDIO_PASSWORD: "CHANGE-ME"
+    volumes:
+      # CHANGE: the folder where you unzipped the Kouri overlay (holds apply.sh).
+      - /DATA/AppData/kouri/overlay:/kouri:ro
+      # CHANGE: Kouri's own data (accounts, chats, projects, skills).
+      - /DATA/AppData/kouri/data:/opt/unsloth-studio
+      # CHANGE: share your existing model downloads so nothing re-downloads.
+      - /DATA/AppData/unsloth/huggingface:/workspace/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
